@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: Jan 13, 2026 at 10:26 AM
+-- Generation Time: Jan 15, 2026 at 12:15 AM
 -- Server version: 10.4.32-MariaDB
 -- PHP Version: 8.2.12
 
@@ -4362,7 +4362,7 @@ INSERT INTO `page_access` (`id`, `page_privilege`, `page_id`, `user_id`) VALUES
 (2284, 1, 109, '224-06342M'),
 (2285, 1, 108, '224-06342M'),
 (2286, 1, 107, '224-06342M'),
-(2288, 1, 110, '224-06342M');
+(2289, 1, 110, '224-06342M');
 
 -- --------------------------------------------------------
 
@@ -4532,7 +4532,7 @@ CREATE TABLE `person_prof_table` (
 --
 
 INSERT INTO `person_prof_table` (`person_id`, `bachelor`, `master`, `doctor`) VALUES
-(1, NULL, NULL, NULL);
+(1, NULL, 'Master of Education', NULL);
 
 -- --------------------------------------------------------
 
@@ -8236,13 +8236,13 @@ CREATE TABLE `user_accounts` (
 --
 
 INSERT INTO `user_accounts` (`id`, `person_id`, `employee_id`, `profile_picture`, `role`, `last_name`, `middle_name`, `first_name`, `email`, `password`, `status`, `dprtmnt_id`, `require_otp`) VALUES
-(1, 1, '224-06342M', 'temp_1764891478917.jpg', 'registrar', 'Montano', 'Placido', 'Mark Anthony', 'markmontano522@gmail.com', '$2b$10$1z0TPyKFo6qtCrVAaA1D4e3qANATLI.pyTLqZinmmT8sF2zMALkDu', 1, 5, 0),
+(1, 1, '224-06342M', 'temp_1764891478917.jpg', 'registrar', 'Montano', 'Placido', 'Mark Anthony', 'markmontano522@gmail.com', '$2b$10$1z0TPyKFo6qtCrVAaA1D4e3qANATLI.pyTLqZinmmT8sF2zMALkDu', 1, 5, 1),
 (2, 2, '241101', NULL, 'student', 'Sapunto', 'N', 'Samantha', 'elhizeelinetharcano@gmail.com', '$2b$10$1z0TPyKFo6qtCrVAaA1D4e3qANATLI.pyTLqZinmmT8sF2zMALkDu', 1, 5, 0),
 (3, 3, '241102', NULL, 'student', 'Raja', 'N', 'Tagama', 'sumalabe.lendhyandrey.deuna@gmail.com', '$2b$10$JH3iH6hajR6rjSxYjL4Ec.JujP6ubZdIBi5H7yYkkmlrpnyfs1gGy', 1, 5, 0),
-(4, 4, '224000001', NULL, 'student', 'Sumalabe', 'S.', 'Lendhy', 'ciruelagenny@gmail.com', '$2b$10$QKH7zR6xjABPcXedktiK0.BNjEXTnowlYmuzc.fW/vfeugr/rZLwO', 1, 5, 0),
+(4, 4, '224000001', NULL, 'student', 'Sumalabe', 'S.', 'Lendhy', 'ciruelagenny@gmail.com', '$2b$10$6cNETx3nNoYEVH1s/841Fep0PQVd43uS.LD1Cv8oMgEqaY3zLHgD.', 1, 5, 0),
 (5, 5, '224000002', NULL, 'student', 'Arcano', '', 'Elhize', 'sazon.m.bsinfotech@gmail.com', '$2b$10$rs7CvEQalC6fd3YMEqdEc.IzijMW3q06TiRlxUyS444FAzaGZYyZa', 1, 5, 1),
 (6, 6, '224000003', NULL, 'registrar', 'Sazon', '', 'Nick', 'sazon.m.bsinfotech@gmail.com', '$2b$10$LOLa4eGzVwGhz8U56ul.mOc9m1HkZVrGK4L4VTSl1WP090A1pcYdq', 1, 5, 0),
-(7, 7, '224000004', NULL, 'student', 'Torres', '', 'Aira Lorainne', 'lendhysumalabe2@gmail.com', '$2b$10$DqGU9vu8B5UAKEOUkdaqA.EQHhH64olJioyp.oAGhX1xOVulv4.IO', 1, 5, 0),
+(7, 7, '224000004', NULL, 'student', 'Torres', '', 'Aira Lorainne', 'lendhysumalabe2@gmail.com', '$2b$10$1z0TPyKFo6qtCrVAaA1D4e3qANATLI.pyTLqZinmmT8sF2zMALkDu', 1, 5, 0),
 (8, 8, '224000005', NULL, 'student', 'Dela Cruz', '', 'Lloyd Cedrick', 'genny.ciruela@gmail.com', '$2b$10$cD2jbPUfSLB0i6Un/CUQFORkntmxPSC7bphyvUtgWGlozgvQZxA7i', 1, 5, 0),
 (9, 9, '224000006', NULL, 'student', 'Cireula', '', 'Genny', 'arcanoelhizeelineth@gmail.com', '$2b$10$gohNof.OTlp09uqfKvX3rej6q/3zsJ7CLcKBZCGKuuvJ0tDmAKizi', 1, 5, 0),
 (10, 10, '12012025', NULL, 'student', 'San Jose', 'Ignacio', 'Dhani', 'aira.lorainne07@gmail.com', '$2b$10$coIvnXECQ2iLHQWRJiuBu.PGv6z74kz1Io2nRuIBjFOeb1Nx3Z1u2', 1, 5, 0),
@@ -8337,8 +8337,8 @@ INSERT INTO `year_table` (`year_id`, `year_description`, `status`) VALUES
 (29, 2022, 0),
 (30, 2023, 0),
 (31, 2024, 0),
-(32, 2025, 0),
-(33, 2026, 1),
+(32, 2025, 1),
+(33, 2026, 0),
 (34, 2027, 0),
 (35, 2028, 0),
 (36, 2029, 0),
@@ -8685,7 +8685,7 @@ ALTER TABLE `medical_requirements`
 -- AUTO_INCREMENT for table `page_access`
 --
 ALTER TABLE `page_access`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2289;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=2290;
 
 --
 -- AUTO_INCREMENT for table `period_status`
